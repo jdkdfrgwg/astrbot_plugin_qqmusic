@@ -29,7 +29,7 @@ SELECT_TIMEOUT = 60
 HTTP_TIMEOUT   = 8
 
 
-@register("astrbot_plugin_qqmusic", "WorkBuddy", "QQ音乐点歌插件，语音/图文发送", "1.0.0")
+@register("astrbot_plugin_qqmusic", "xiaoyunsha", "QQ音乐点歌插件，语音/图文发送", "1.0.0")
 class QQMusicPlugin(Star):
 
     def __init__(self, context: Context, config: AstrBotConfig):
