@@ -1,0 +1,14 @@
+{
+  "m_token": {
+    "description": "慕名API认证令牌",
+    "type": "string",
+    "hint": "在 https://xiaoapi.cn 注册后获取，注册即送15000积分。付费接口必填。",
+    "obvious_hint": true
+  },
+  "debug": {
+    "description": "调试日志",
+    "type": "bool",
+    "default": false,
+    "hint": "开启后输出发送失败原因等调试信息。"
+  }
+}

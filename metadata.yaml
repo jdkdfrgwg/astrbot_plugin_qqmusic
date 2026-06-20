@@ -1,0 +1,11 @@
+name: astrbot_plugin_qqmusic
+desc: QQ点歌插件 - 基于慕名API的QQ音乐无损音频点歌，支持音乐卡片/语音消息发送（可无视VIP限制）
+display_name: QQ点歌
+short_desc: QQ音乐点歌，支持卡片/语音发送
+author: xiaoyunsha
+version: 1.0.0
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+astrbot_version: ">=4.16,<5"
